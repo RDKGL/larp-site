@@ -6,127 +6,197 @@
     <meta name="description" content="Preview ten Qylock themes for SDDM and pick your favorite in the Larp Linux installer.">
     <meta name="referrer" content="no-referrer">
     <title>Login screen themes · Larp Linux</title>
-    <link rel="alternate" hreflang="ru" href="../">
-    <link rel="alternate" hreflang="en" href="./">
+    <link rel="alternate" hreflang="ru" href="../index.html">
+    <link rel="alternate" hreflang="en" href="./index.html">
     <link rel="icon" href="../assets/larp.webp" type="image/webp">
     <link rel="stylesheet" href="../assets/gallery.css">
+    <script defer src="../assets/carousel.js"></script>
 </head>
 <body>
 <header>
     <div class="topbar wrap">
-        <a class="brand" href="./">
+        <a class="brand" href="./index.html">
             <img src="../assets/larp.webp" alt="" width="32" height="32"> Larp Linux
         </a>
         <nav class="languages" aria-label="Language">
-            <a href="../" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
-            <a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+            <a href="../index.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
+            <a href="./index.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
         </nav>
     </div>
 </header>
-<main>
-    <section class="hero">
-        <div class="hero-inner wrap">
-            <div>
-                <h1>Login screen themes</h1>
-                <p>Preview ten Qylock themes for SDDM and pick your favorite in the Larp Linux installer.</p>
-                <a class="browse" href="#themes">Browse themes</a>
-            </div>
-            <article class="card featured" id="genshin-impact">
-    <a class="preview" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/genshin.gif" aria-label="Open animation · Genshin Impact">
-        <img src="../assets/previews/genshin.webp" alt="" fetchpriority="high" decoding="async">
-    </a>
-    <footer>
-        <h2>Genshin Impact</h2>
-        <a href="https://github.com/Darkkal44/qylock/tree/main/themes/Genshin">Source</a>
-    </footer>
-</article>
+<main class="wrap">
+    <div class="intro">
+        <h1>Login screen themes</h1>
+        <p>Preview ten Qylock themes for SDDM and pick your favorite in the Larp Linux installer.</p>
+    </div>
+    <section class="carousel" aria-label="Theme carousel">
+        <div class="viewport" tabindex="0" aria-describedby="carousel-hint">
+            <figure class="slide" id="genshin-impact">
+                <div class="preview-stage">
+                    <img class="backdrop" src="../assets/previews/genshin.webp" alt="" aria-hidden="true" draggable="false" decoding="async">
+                    <div class="neighbors" aria-hidden="true">
+                        <img class="neighbor previous" src="../assets/previews/nier_automata.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                        <img class="neighbor next" src="../assets/previews/star_rail.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                    </div>
+                    <a class="preview" draggable="false" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/genshin.gif" aria-label="Open animation · Genshin Impact">
+                        <img draggable="false" src="../assets/previews/genshin.webp" alt="" width="400" height="225" fetchpriority="high" decoding="async">
+                    </a>
+                </div>
+                <figcaption>
+                    <h2>Genshin Impact</h2>
+                    <a href="https://github.com/Darkkal44/qylock/tree/main/themes/Genshin">Source</a>
+                </figcaption>
+            </figure>
+            <figure class="slide" id="honkai-star-rail" hidden>
+                <div class="preview-stage">
+                    <img class="backdrop" src="../assets/previews/star_rail.webp" alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async">
+                    <div class="neighbors" aria-hidden="true">
+                        <img class="neighbor previous" src="../assets/previews/genshin.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                        <img class="neighbor next" src="../assets/previews/nothing.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                    </div>
+                    <a class="preview" draggable="false" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/star_rail.gif" aria-label="Open animation · Honkai: Star Rail">
+                        <img draggable="false" src="../assets/previews/star_rail.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+                    </a>
+                </div>
+                <figcaption>
+                    <h2>Honkai: Star Rail</h2>
+                    <a href="https://github.com/Darkkal44/qylock/tree/main/themes/star-rail">Source</a>
+                </figcaption>
+            </figure>
+            <figure class="slide" id="nothing" hidden>
+                <div class="preview-stage">
+                    <img class="backdrop" src="../assets/previews/nothing.webp" alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async">
+                    <div class="neighbors" aria-hidden="true">
+                        <img class="neighbor previous" src="../assets/previews/star_rail.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                        <img class="neighbor next" src="../assets/previews/material-you.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                    </div>
+                    <a class="preview" draggable="false" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/nothing.gif" aria-label="Open animation · Nothing">
+                        <img draggable="false" src="../assets/previews/nothing.webp" alt="" width="400" height="226" loading="lazy" decoding="async">
+                    </a>
+                </div>
+                <figcaption>
+                    <h2>Nothing</h2>
+                    <a href="https://github.com/Darkkal44/qylock/tree/main/themes/nothing">Source</a>
+                </figcaption>
+            </figure>
+            <figure class="slide" id="material-you" hidden>
+                <div class="preview-stage">
+                    <img class="backdrop" src="../assets/previews/material-you.webp" alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async">
+                    <div class="neighbors" aria-hidden="true">
+                        <img class="neighbor previous" src="../assets/previews/nothing.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                        <img class="neighbor next" src="../assets/previews/material-you-dark.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                    </div>
+                    <a class="preview" draggable="false" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/material-you.gif" aria-label="Open animation · Material You">
+                        <img draggable="false" src="../assets/previews/material-you.webp" alt="" width="400" height="226" loading="lazy" decoding="async">
+                    </a>
+                </div>
+                <figcaption>
+                    <h2>Material You</h2>
+                    <a href="https://github.com/Darkkal44/qylock/tree/main/themes/material-you">Source</a>
+                </figcaption>
+            </figure>
+            <figure class="slide" id="material-you-dark" hidden>
+                <div class="preview-stage">
+                    <img class="backdrop" src="../assets/previews/material-you-dark.webp" alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async">
+                    <div class="neighbors" aria-hidden="true">
+                        <img class="neighbor previous" src="../assets/previews/material-you.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                        <img class="neighbor next" src="../assets/previews/pixel-cyberpunk.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                    </div>
+                    <a class="preview" draggable="false" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/material-you-dark.gif" aria-label="Open animation · Material You Dark">
+                        <img draggable="false" src="../assets/previews/material-you-dark.webp" alt="" width="960" height="600" loading="lazy" decoding="async">
+                    </a>
+                </div>
+                <figcaption>
+                    <h2>Material You Dark</h2>
+                    <a href="https://github.com/Darkkal44/qylock/tree/main/themes/material-you-dark">Source</a>
+                </figcaption>
+            </figure>
+            <figure class="slide" id="pixel-cyberpunk" hidden>
+                <div class="preview-stage">
+                    <img class="backdrop" src="../assets/previews/pixel-cyberpunk.webp" alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async">
+                    <div class="neighbors" aria-hidden="true">
+                        <img class="neighbor previous" src="../assets/previews/material-you-dark.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                        <img class="neighbor next" src="../assets/previews/pixel_dusk_city.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                    </div>
+                    <a class="preview" draggable="false" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/pixel-cyberpunk.gif" aria-label="Open animation · Pixel · Cyberpunk">
+                        <img draggable="false" src="../assets/previews/pixel-cyberpunk.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+                    </a>
+                </div>
+                <figcaption>
+                    <h2>Pixel · Cyberpunk</h2>
+                    <a href="https://github.com/Darkkal44/qylock/tree/main/themes/pixel-cyberpunk">Source</a>
+                </figcaption>
+            </figure>
+            <figure class="slide" id="pixel-dusk-city" hidden>
+                <div class="preview-stage">
+                    <img class="backdrop" src="../assets/previews/pixel_dusk_city.webp" alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async">
+                    <div class="neighbors" aria-hidden="true">
+                        <img class="neighbor previous" src="../assets/previews/pixel-cyberpunk.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                        <img class="neighbor next" src="../assets/previews/pixel_munchlax.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                    </div>
+                    <a class="preview" draggable="false" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/pixel_dusk_city.gif" aria-label="Open animation · Pixel · Dusk City">
+                        <img draggable="false" src="../assets/previews/pixel_dusk_city.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+                    </a>
+                </div>
+                <figcaption>
+                    <h2>Pixel · Dusk City</h2>
+                    <a href="https://github.com/Darkkal44/qylock/tree/main/themes/pixel-dusk-city">Source</a>
+                </figcaption>
+            </figure>
+            <figure class="slide" id="pixel-munchlax" hidden>
+                <div class="preview-stage">
+                    <img class="backdrop" src="../assets/previews/pixel_munchlax.webp" alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async">
+                    <div class="neighbors" aria-hidden="true">
+                        <img class="neighbor previous" src="../assets/previews/pixel_dusk_city.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                        <img class="neighbor next" src="../assets/previews/the_last_of_us.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                    </div>
+                    <a class="preview" draggable="false" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/pixel_munchlax.gif" aria-label="Open animation · Pixel · Munchlax">
+                        <img draggable="false" src="../assets/previews/pixel_munchlax.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+                    </a>
+                </div>
+                <figcaption>
+                    <h2>Pixel · Munchlax</h2>
+                    <a href="https://github.com/Darkkal44/qylock/tree/main/themes/pixel-munchlax">Source</a>
+                </figcaption>
+            </figure>
+            <figure class="slide" id="the-last-of-us" hidden>
+                <div class="preview-stage">
+                    <img class="backdrop" src="../assets/previews/the_last_of_us.webp" alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async">
+                    <div class="neighbors" aria-hidden="true">
+                        <img class="neighbor previous" src="../assets/previews/pixel_munchlax.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                        <img class="neighbor next" src="../assets/previews/nier_automata.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                    </div>
+                    <a class="preview" draggable="false" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/the_last_of_us.gif" aria-label="Open animation · The Last of Us">
+                        <img draggable="false" src="../assets/previews/the_last_of_us.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+                    </a>
+                </div>
+                <figcaption>
+                    <h2>The Last of Us</h2>
+                    <a href="https://github.com/Darkkal44/qylock/tree/main/themes/last-of-us">Source</a>
+                </figcaption>
+            </figure>
+            <figure class="slide" id="nier-automata" hidden>
+                <div class="preview-stage">
+                    <img class="backdrop" src="../assets/previews/nier_automata.webp" alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async">
+                    <div class="neighbors" aria-hidden="true">
+                        <img class="neighbor previous" src="../assets/previews/the_last_of_us.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                        <img class="neighbor next" src="../assets/previews/genshin.webp" alt="" loading="lazy" decoding="async" draggable="false">
+                    </div>
+                    <a class="preview" draggable="false" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/nier_automata.gif" aria-label="Open animation · NieR: Automata">
+                        <img draggable="false" src="../assets/previews/nier_automata.webp" alt="" width="400" height="225" loading="lazy" decoding="async">
+                    </a>
+                </div>
+                <figcaption>
+                    <h2>NieR: Automata</h2>
+                    <a href="https://github.com/Darkkal44/qylock/tree/main/themes/nier-automata">Source</a>
+                </figcaption>
+            </figure>
         </div>
-    </section>
-    <section class="catalog wrap" id="themes" aria-labelledby="gallery-title">
-        <h2 id="gallery-title">More themes</h2>
-        <div class="grid">
-<article class="card" id="honkai-star-rail">
-    <a class="preview" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/star_rail.gif" aria-label="Open animation · Honkai: Star Rail">
-        <img src="../assets/previews/star_rail.webp" alt="" loading="lazy" decoding="async">
-    </a>
-    <footer>
-        <h3>Honkai: Star Rail</h3>
-        <a href="https://github.com/Darkkal44/qylock/tree/main/themes/star-rail">Source</a>
-    </footer>
-</article>
-<article class="card" id="nothing">
-    <a class="preview" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/nothing.gif" aria-label="Open animation · Nothing">
-        <img src="../assets/previews/nothing.webp" alt="" loading="lazy" decoding="async">
-    </a>
-    <footer>
-        <h3>Nothing</h3>
-        <a href="https://github.com/Darkkal44/qylock/tree/main/themes/nothing">Source</a>
-    </footer>
-</article>
-<article class="card" id="material-you">
-    <a class="preview" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/material-you.gif" aria-label="Open animation · Material You">
-        <img src="../assets/previews/material-you.webp" alt="" loading="lazy" decoding="async">
-    </a>
-    <footer>
-        <h3>Material You</h3>
-        <a href="https://github.com/Darkkal44/qylock/tree/main/themes/material-you">Source</a>
-    </footer>
-</article>
-<article class="card" id="material-you-dark">
-    <a class="preview" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/material-you-dark.gif" aria-label="Open animation · Material You Dark">
-        <img src="../assets/previews/material-you-dark.webp" alt="" loading="lazy" decoding="async">
-    </a>
-    <footer>
-        <h3>Material You Dark</h3>
-        <a href="https://github.com/Darkkal44/qylock/tree/main/themes/material-you-dark">Source</a>
-    </footer>
-</article>
-<article class="card" id="pixel-cyberpunk">
-    <a class="preview" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/pixel-cyberpunk.gif" aria-label="Open animation · Pixel · Cyberpunk">
-        <img src="../assets/previews/pixel-cyberpunk.webp" alt="" loading="lazy" decoding="async">
-    </a>
-    <footer>
-        <h3>Pixel · Cyberpunk</h3>
-        <a href="https://github.com/Darkkal44/qylock/tree/main/themes/pixel-cyberpunk">Source</a>
-    </footer>
-</article>
-<article class="card" id="pixel-dusk-city">
-    <a class="preview" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/pixel_dusk_city.gif" aria-label="Open animation · Pixel · Dusk City">
-        <img src="../assets/previews/pixel_dusk_city.webp" alt="" loading="lazy" decoding="async">
-    </a>
-    <footer>
-        <h3>Pixel · Dusk City</h3>
-        <a href="https://github.com/Darkkal44/qylock/tree/main/themes/pixel-dusk-city">Source</a>
-    </footer>
-</article>
-<article class="card" id="pixel-munchlax">
-    <a class="preview" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/pixel_munchlax.gif" aria-label="Open animation · Pixel · Munchlax">
-        <img src="../assets/previews/pixel_munchlax.webp" alt="" loading="lazy" decoding="async">
-    </a>
-    <footer>
-        <h3>Pixel · Munchlax</h3>
-        <a href="https://github.com/Darkkal44/qylock/tree/main/themes/pixel-munchlax">Source</a>
-    </footer>
-</article>
-<article class="card" id="the-last-of-us">
-    <a class="preview" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/the_last_of_us.gif" aria-label="Open animation · The Last of Us">
-        <img src="../assets/previews/the_last_of_us.webp" alt="" loading="lazy" decoding="async">
-    </a>
-    <footer>
-        <h3>The Last of Us</h3>
-        <a href="https://github.com/Darkkal44/qylock/tree/main/themes/last-of-us">Source</a>
-    </footer>
-</article>
-<article class="card" id="nier-automata">
-    <a class="preview" href="https://raw.githubusercontent.com/Darkkal44/qylock/main/Assets/nier_automata.gif" aria-label="Open animation · NieR: Automata">
-        <img src="../assets/previews/nier_automata.webp" alt="" loading="lazy" decoding="async">
-    </a>
-    <footer>
-        <h3>NieR: Automata</h3>
-        <a href="https://github.com/Darkkal44/qylock/tree/main/themes/nier-automata">Source</a>
-    </footer>
-</article>
+        <div class="controls" hidden>
+            <div class="dots" role="group" aria-label="Select a theme"></div>
+            <button type="button" class="autoplay" data-pause="Pause" data-resume="Resume">Pause</button>
         </div>
+        <p class="hint" id="carousel-hint">Swipe, drag, or use the left and right arrow keys.</p>
     </section>
 </main>
 <footer class="credits wrap">
