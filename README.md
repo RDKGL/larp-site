@@ -1,6 +1,6 @@
 # Larp Linux SDDM theme gallery
 
-The GitLab Pages pipeline publishes the [`public/`](public/) folder when changes land on the default branch. The Russian gallery is at `/sddm-screens/` and the English gallery is at `/sddm-screens/en/`. For a manual deployment to another static host, upload the contents of `public/`.
+The GitHub Pages workflow publishes the [`public/`](public/) folder on every push to `main`. In the repository settings, open **Pages** and select **GitHub Actions** as the source. The Russian gallery is at [`/larp-site/sddm-screens/`](https://rdkgl.github.io/larp-site/sddm-screens/) and the English gallery is at [`/larp-site/sddm-screens/en/`](https://rdkgl.github.io/larp-site/sddm-screens/en/).
 
 The WebP thumbnails are frames from [Qylock’s published previews](https://github.com/Darkkal44/qylock#gallery). Each thumbnail opens the original animation. The gallery links to the theme source and the upstream artwork and font credits.
 
